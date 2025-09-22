@@ -1,0 +1,27 @@
+[rpc]
+url = "https://polygon-rpc.com/"
+
+[dex.a]
+name = "QuickSwap"
+router = "0xa5E0829CaCEd8fFDD4De3c43696c57F7D7A678ff" # example
+type = "uniswap_v2"
+
+[dex.b]
+name = "SushiSwap"
+router = "0x1b02da8cb0d097eb8d57a175b88c7d8b47997506" # example
+type = "uniswap_v2"
+
+[token]
+base = "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619" # WETH on Polygon (example)
+quote = "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174" # USDC on Polygon (example)
+base_decimals = 18
+quote_decimals = 6
+
+[trade]
+trade_size_in_base = "0.1" # 0.1 WETH
+min_profit_usdc = 1.0
+simulated_gas_usdc = 0.5
+poll_interval_seconds = 15
+
+[database]
+url = "postgres://user:password@localhost:5432/polygon_arb"
